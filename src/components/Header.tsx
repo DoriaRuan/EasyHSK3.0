@@ -33,9 +33,9 @@ export function Header({
             aria-hidden="true"
             className="inline-flex h-7 w-7 items-center justify-center rounded-sm bg-red-700 font-hanzi text-sm font-bold text-white"
           >
-            汉
+            HSK3.0
           </span>
-          <span>HánNgữ HSK</span>
+          <span>Easy HSK 3.0</span>
         </button>
 
         {/* Zone 2: Clean single-line text nav links */}
