@@ -1,0 +1,6 @@
+{
+  "name": "HánNgữ HSK 3.0",
+  "description": "Nền tảng tự học tiếng Trung tổng hợp HSK 1–6 chuẩn HSK 3.0 với flashcard âm thanh, bài khóa thực tế, mini-game trí nhớ và bài kiểm tra 30 câu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
